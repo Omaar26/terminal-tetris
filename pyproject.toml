@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "terminal-tetris"
+version = "1.0.0"
+description = "Retro-modern Terminal Tetris with 24-bit TrueColor visuals, 4-channel 8-bit chiptune audio, Classic & Modern modes."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+    { name = "Omar" },
+]
+keywords = ["tetris", "terminal", "cli", "game", "tui", "chiptune", "retro", "ansi"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Games/Entertainment :: Puzzle Games",
+]
+dependencies = []
+
+[project.scripts]
+terminal-tetris = "tetris.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/Omaar26/terminal-tetris"
+Repository = "https://github.com/Omaar26/terminal-tetris"
+Issues = "https://github.com/Omaar26/terminal-tetris/issues"
+
+[tool.setuptools.packages.find]
+include = ["tetris*"]
